@@ -1,0 +1,5 @@
+{
+  "name": "baxaj",
+  "version": "0.1.0",
+  "description": "Heading levels checks for HTML pages (typescript, single file, no dependencies)"
+}
